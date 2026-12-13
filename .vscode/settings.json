@@ -1,0 +1,9 @@
+{
+  "liveServer.settings.root": "/static",
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "data/**",
+    "**/__pycache__/**",
+    "**/*.sqlite*"
+  ]
+}
